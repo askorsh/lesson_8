@@ -1,7 +1,7 @@
 from typing import Optional
 from sqlalchemy import select
 from sqlalchemy.orm import Session
-from models import User, Order
+from app.models import User, Order
 
 
 class UserRepository:
